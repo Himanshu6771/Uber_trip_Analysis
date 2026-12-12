@@ -332,19 +332,3 @@ and investigate.
 
 ------------------------------------------------------------------------
 
-## Project Structure
-
-A suggested GitHub repository layout:
-
-``` text
-Uber-Trip-Analysis/
-│
-├── README.md
-├── PROJECT_DOCUMENTATION.md
-├── uber_trip_Analysis.pbix
-└── assets/
-    └── dashboard-screenshots/
-```
-
-Add dashboard screenshots to the `assets/dashboard-screenshots/` folder
-if you want to include visual previews in the GitHub documentation.
