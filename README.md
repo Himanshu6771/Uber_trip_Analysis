@@ -1,5 +1,5 @@
 
-# 🚕 Uber Trip Analysis
+#  Uber Trip Analysis
 
 ### Interactive Business Intelligence Dashboard \| Power BI
 
@@ -14,13 +14,13 @@ BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoCo
 
 ------------------------------------------------------------------------
 
-## 🎯 Project Objective
+##  Project Objective
 
 Build an interactive Power BI dashboard to explore Uber trip data,
 identify booking and time-based patterns, understand revenue and vehicle
 performance, and support data-driven operational decisions.
 
-## 📊 Dashboard Pages
+## Dashboard Pages
 
   -----------------------------------------------------------------------
   Page                                What it covers
@@ -39,7 +39,7 @@ performance, and support data-driven operational decisions.
                                       investigation.
   -----------------------------------------------------------------------
 
-## 🔍 Key Analysis Areas
+##  Key Analysis Areas
 
 -   **Booking & Revenue:** Total bookings, total booking amount, and
     average booking amount.
@@ -52,7 +52,7 @@ performance, and support data-driven operational decisions.
 -   **Time Trends:** Explore daily and hourly demand patterns.
 -   **Trip & Payment Mix:** Compare day/night trips and payment methods.
 
-## 🛠️ Tools & Skills
+## Tools & Skills
 
   -----------------------------------------------------------------------
   Tool                                Application
@@ -71,7 +71,7 @@ performance, and support data-driven operational decisions.
                                       area charts, tables, and slicers
   -----------------------------------------------------------------------
 
-## 💡 Business Value
+## Business Value
 
 The dashboard can help stakeholders:
 
@@ -81,7 +81,7 @@ The dashboard can help stakeholders:
 -   Support driver allocation and operational planning.
 -   Investigate individual trips through detailed records.
 
-## 📁 Project File
+## Project File
 
 Open **`uber_trip_Analysis.pbix`** in Microsoft Power BI Desktop to
 explore the report and interact with its filters and visuals.
